@@ -2,7 +2,12 @@ name: Build APK
 
 on:
   push:
+    branches-ignore:
+      - apk-build
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -26,3 +31,16 @@ jobs:
         with:
           name: InboundGuard-apk
           path: app/build/outputs/apk/debug/*.apk
+
+      # Also saves the APK in the "apk-build" branch, so it can be downloaded
+      # straight from the repository (Code tab -> branch apk-build -> InboundGuard.apk).
+      - name: Publish APK to apk-build branch
+        run: |
+          mkdir -p /tmp/out
+          cp app/build/outputs/apk/debug/app-debug.apk /tmp/out/InboundGuard.apk
+          cd /tmp/out
+          git init -q -b apk-build
+          git add InboundGuard.apk
+          git -c user.name="github-actions" -c user.email="github-actions@users.noreply.github.com" \
+            commit -q -m "InboundGuard APK built from ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" apk-build
