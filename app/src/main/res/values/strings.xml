@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Inbound Guard</string>
+    <string name="service_label">Inbound Guard (WMS quantity check)</string>
+    <string name="service_description">Adds a double check to the quantity screen of the WMS app and reminds users about containers that were not closed. It only acts inside the WMS app (com.ss.android.pda) and does not change it.</string>
+
+    <!-- Quantity check -->
+    <string name="shield_label">✓ CHECK &amp; CONFIRM</string>
+    <string name="enter_qty_first">Enter the quantity first.</string>
+    <string name="confirm_failed">Could not press Confirm. Please tap the button again.</string>
+    <string name="check_title">Quantity check</string>
+    <string name="type_again">Type the quantity again</string>
+    <string name="goods_label">Item</string>
+    <string name="container_label">Container</string>
+    <string name="qty_label">Quantity</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="back">Back</string>
+    <string name="mismatch_title">Quantities do not match</string>
+    <string name="mismatch_detail">Screen: %1$s\nYou typed: %2$s</string>
+    <string name="mismatch_hint">Count the carton again. If the quantity on the screen is wrong, go back and correct it there.</string>
+    <string name="type_again_btn">Type again</string>
+    <string name="back_to_screen">Back to screen</string>
+    <string name="confirm_question">Receive this quantity?</string>
+    <string name="confirm_into">into container</string>
+    <string name="yes_confirm">YES, CONFIRM</string>
+    <string name="edit">Edit</string>
+
+    <!-- Open container reminder -->
+    <string name="reminder_title">Container still open</string>
+    <string name="reminder_block">You cannot start a new receipt until this container is closed. Press Back to return.</string>
+    <string name="reminder_info">This container has not been closed yet.</string>
+    <string name="reminder_how">Go back to the receipt and tap \"Close container\". If that is no longer possible, ask your team leader.</string>
+    <string name="since">Open since %1$s</string>
+    <string name="tl_release">Team leader release</string>
+    <string name="hide">Hide</string>
+    <string name="pin_title">Team leader PIN</string>
+    <string name="wrong_pin">Wrong PIN</string>
+    <string name="pin_locked">Too many wrong attempts. Wait 1 minute.</string>
+    <string name="banner">⚠ Container still open: %1$s. Tap for details.</string>
+
+    <!-- Settings screen -->
+    <string name="status_on">Guard is ON</string>
+    <string name="status_off">Guard is OFF</string>
+    <string name="setup_steps">1. Tap the button below.\n2. Choose \"Inbound Guard\" and switch it on.\n3. Android 13 or later: if the switch is greyed out, open App info for Inbound Guard, tap ⋮ and \"Allow restricted settings\", then try again.</string>
+    <string name="open_a11y">Open accessibility settings</string>
+    <string name="wms_missing">The WMS app (com.ss.android.pda) was not found on this device.</string>
+    <string name="open_container_section">Open container</string>
+    <string name="none_open">No open container.</string>
+    <string name="release_pin">Release with PIN</string>
+    <string name="settings_section">Settings</string>
+    <string name="unlock">Unlock settings (team leader PIN)</string>
+    <string name="lock">Lock settings</string>
+    <string name="opt_double">Double entry and confirmation on the quantity screen</string>
+    <string name="opt_reminder">Open container reminder</string>
+    <string name="change_pin">Change PIN</string>
+    <string name="new_pin">New PIN (at least 4 digits)</string>
+    <string name="pin_changed">PIN changed</string>
+    <string name="pin_too_short">The PIN must have at least 4 digits.</string>
+    <string name="default_pin_warning">The PIN is still the default (1234). Change it before use.</string>
+    <string name="stats_section">Since the log started</string>
+    <string name="stats">Quantities checked and confirmed: %1$d\nMismatches caught: %2$d\nContainers released by PIN: %3$d\nNew receipts blocked: %4$d</string>
+    <string name="log_section">Log (newest first)</string>
+    <string name="share_log">Share log</string>
+</resources>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Inbound Guard</string>
+    <string name="service_label">Inbound Guard (WMS-Mengenprüfung)</string>
+    <string name="service_description">Ergänzt den Mengen-Bildschirm der WMS-App um eine doppelte Prüfung und erinnert an Container, die nicht geschlossen wurden. Wirkt nur innerhalb der WMS-App (com.ss.android.pda) und verändert sie nicht.</string>
+
+    <!-- Mengenprüfung -->
+    <string name="shield_label">✓ PRÜFEN &amp; BESTÄTIGEN</string>
+    <string name="enter_qty_first">Bitte zuerst die Menge eingeben.</string>
+    <string name="confirm_failed">Bestätigen konnte nicht gedrückt werden. Bitte die Taste erneut antippen.</string>
+    <string name="check_title">Mengenprüfung</string>
+    <string name="type_again">Menge erneut eingeben</string>
+    <string name="goods_label">Artikel</string>
+    <string name="container_label">Container</string>
+    <string name="qty_label">Menge</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="back">Zurück</string>
+    <string name="mismatch_title">Mengen stimmen nicht überein</string>
+    <string name="mismatch_detail">Bildschirm: %1$s\nIhre Eingabe: %2$s</string>
+    <string name="mismatch_hint">Karton erneut zählen. Ist die Menge auf dem Bildschirm falsch, dort zurückgehen und korrigieren.</string>
+    <string name="type_again_btn">Erneut eingeben</string>
+    <string name="back_to_screen">Zurück zum Bildschirm</string>
+    <string name="confirm_question">Diese Menge vereinnahmen?</string>
+    <string name="confirm_into">in Container</string>
+    <string name="yes_confirm">JA, BESTÄTIGEN</string>
+    <string name="edit">Ändern</string>
+
+    <!-- Erinnerung offener Container -->
+    <string name="reminder_title">Container noch offen</string>
+    <string name="reminder_block">Ein neuer Wareneingang ist erst möglich, wenn dieser Container geschlossen ist. Mit Zurück kehren Sie zurück.</string>
+    <string name="reminder_info">Dieser Container wurde noch nicht geschlossen.</string>
+    <string name="reminder_how">Zurück zum Wareneingang gehen und \"Container schließen\" antippen. Ist das nicht mehr möglich, bitte die Teamleitung fragen.</string>
+    <string name="since">Offen seit %1$s</string>
+    <string name="tl_release">Freigabe durch Teamleitung</string>
+    <string name="hide">Ausblenden</string>
+    <string name="pin_title">PIN der Teamleitung</string>
+    <string name="wrong_pin">Falsche PIN</string>
+    <string name="pin_locked">Zu viele falsche Versuche. Bitte 1 Minute warten.</string>
+    <string name="banner">⚠ Container noch offen: %1$s. Für Details antippen.</string>
+
+    <!-- Einstellungen -->
+    <string name="status_on">Guard ist AN</string>
+    <string name="status_off">Guard ist AUS</string>
+    <string name="setup_steps">1. Unten auf die Schaltfläche tippen.\n2. \"Inbound Guard\" wählen und einschalten.\n3. Ab Android 13: Ist der Schalter ausgegraut, App-Info von Inbound Guard öffnen, auf ⋮ tippen, \"Eingeschränkte Einstellungen zulassen\" wählen und erneut versuchen.</string>
+    <string name="open_a11y">Bedienungshilfen öffnen</string>
+    <string name="wms_missing">Die WMS-App (com.ss.android.pda) wurde auf diesem Gerät nicht gefunden.</string>
+    <string name="open_container_section">Offener Container</string>
+    <string name="none_open">Kein offener Container.</string>
+    <string name="release_pin">Mit PIN freigeben</string>
+    <string name="settings_section">Einstellungen</string>
+    <string name="unlock">Einstellungen entsperren (PIN der Teamleitung)</string>
+    <string name="lock">Einstellungen sperren</string>
+    <string name="opt_double">Doppelte Eingabe und Bestätigung auf dem Mengen-Bildschirm</string>
+    <string name="opt_reminder">Erinnerung an offene Container</string>
+    <string name="change_pin">PIN ändern</string>
+    <string name="new_pin">Neue PIN (mindestens 4 Ziffern)</string>
+    <string name="pin_changed">PIN geändert</string>
+    <string name="pin_too_short">Die PIN muss mindestens 4 Ziffern haben.</string>
+    <string name="default_pin_warning">Die PIN ist noch die Standard-PIN (1234). Vor dem Einsatz bitte ändern.</string>
+    <string name="stats_section">Seit Beginn des Protokolls</string>
+    <string name="stats">Geprüfte und bestätigte Mengen: %1$d\nAbgefangene Abweichungen: %2$d\nPer PIN freigegebene Container: %3$d\nBlockierte neue Wareneingänge: %4$d</string>
+    <string name="log_section">Protokoll (neueste zuerst)</string>
+    <string name="share_log">Protokoll teilen</string>
+</resources>
